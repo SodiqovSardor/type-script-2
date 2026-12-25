@@ -26,7 +26,7 @@ const year: number = 2026; // type number bolib turib 2026 ni qoshtirnoq ichida 
 
 // console.log(total);
 
-// task 5
+// task 5 - Done !
 const priceInput = "4000";
 const countInput = "uch";
 
