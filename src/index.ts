@@ -1,20 +1,40 @@
 // task 1 - Done !
-const myname: string = "Sardor";
-console.log(myname);
+const phone: string = "+998901234567";
+const rating: number = 4.8;
+const hasTicket: boolean = false;
 
 // task 2 - Done !
-// const age: number = "12" // 2 chi task uchun spetsialno xato qildim
+const title: string = "kichkina shaxzoda";
+const pages: number = 96;
+const isFinished: boolean = true;
+const author: string = "Antoine de Saint-Exupery";
 
-// noEmitOnError false bolganda error ko'rsatdi va error bolgani bilan ham dist/ folder yaratdi
-// noEmitOnError true bolganda error ko'rsatdi lekin dist/ folder yaratmadi
+console.log(`${title} , ${pages} , ${isFinished} , ${author}`);
 
-// task 3 - Done ! 
-const title: string = "Matematika"; // "Alifbo" ni "Matematikaga almashtirdim 5task uchun"
-const pages: number = 200; // "200" turganda string is not assignable to type number dedi . To'gri kodda 200 turadi
-console.log(title , pages); // pages number bolgani bilan "200" da qoshtirnoq bor shunga bu string
+// task 3 - Done !
+const count: number = 3; // number type orniga katta bilan Number yozib qoyilgan va 3 qoshtirnoqlar ichida edi
+const isOpen: boolean = false; // type boolean bolib turib false ni qoshtirnoq ichida yozib qoyilgan edi
+const year: number = 2026; // type number bolib turib 2026 ni qoshtirnoq ichida yozib qoyilgan edi
 
-// task4
-// dist/index.js da :string , :number  yoqoldi chunki browser va node typescript tushunmaydi ula shunchaki javascript tushunadi 
+// task 4 - Done ! 
+// const priceInput = "4000";
+// const countInput = "3";
 
-// task5 
-// men 3 chi taskdagi title ni "Alifbodan" "Matematikaga" almashtirdim va kompilyatsya qilmasdan shunchaki node dist/index.js ni yozib ko'rdim va u eski outputni chiqardi chunki yangi yozgan ts codim js ga kompilyatsya qilinmagan edi keyin kodni kompilyatsya qilib yana node dist/index.js qilib kordim va rezultatda yozgan "Matematika 200" chibqdi 
+// const price: number = Number(priceInput);
+// const countproduct: number = Number(countInput);
+// const total: number = price * countproduct;
+
+// console.log(total);
+
+// task 5
+const priceInput = "4000";
+const countInput = "uch";
+
+const price: number = Number(priceInput);
+const countproduct: number = Number(countInput);
+
+if (Number.isNaN(price) || Number.isNaN(countproduct)) {
+  console.log("narx yoki countga son kiriting!");
+} else {
+  console.log(price * countproduct);
+}
