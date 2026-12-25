@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist",
+    "target": "es2022",
+    "strict": true,
+    "noEmitOnError": true // true turadi ikkinchi task uchun falsga almashtirdim keyin yana true ga almashtirdim
+  }
+}
