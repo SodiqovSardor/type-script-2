@@ -1,40 +1,40 @@
 // task 1 - Done !
-const phone: string = "+998901234567";
-const rating: number = 4.8;
-const hasTicket: boolean = false;
+let title = "Alifbo"; // string
+const pages = 120; // 120 chunki const
+let total = 5 * 2; // number
+const label = "Narxi: " + 5; // string
 
 // task 2 - Done !
-const title: string = "kichkina shaxzoda";
-const pages: number = 96;
-const isFinished: boolean = true;
-const author: string = "Antoine de Saint-Exupery";
-
-console.log(`${title} , ${pages} , ${isFinished} , ${author}`);
+const country = "O'zbekiston"; // "O'zbekiston" yoki let da string boladi
+let winner: string; // value yo'q
+const isOpen = true; // true db qarimiz let da boolean boladi
 
 // task 3 - Done !
-const count: number = 3; // number type orniga katta bilan Number yozib qoyilgan va 3 qoshtirnoqlar ichida edi
-const isOpen: boolean = false; // type boolean bolib turib false ni qoshtirnoq ichida yozib qoyilgan edi
-const year: number = 2026; // type number bolib turib 2026 ni qoshtirnoq ichida yozib qoyilgan edi
+const input: unknown = "salom";
 
-// task 4 - Done ! 
-// const priceInput = "4000";
-// const countInput = "3";
+if (typeof input === "string") {
+  console.log(input.length);
+}
 
-// const price: number = Number(priceInput);
-// const countproduct: number = Number(countInput);
-// const total: number = price * countproduct;
+// task 4 - Done !
+const inputNumber: unknown = 7;
 
-// console.log(total);
+if (typeof inputNumber === "number") {
+  console.log(inputNumber * 2);
+}
 
-// task 5
-const priceInput = "4000";
-const countInput = "uch";
+// task 5 - Done !
+const a = ["25", "true", "null"];
 
-const price: number = Number(priceInput);
-const countproduct: number = Number(countInput);
+for (let i = 0; i < a.length; i++) {
+  const elemnt = a[i];
+  const value: unknown = JSON.parse(elemnt);
 
-if (Number.isNaN(price) || Number.isNaN(countproduct)) {
-  console.log("narx yoki countga son kiriting!");
-} else {
-  console.log(price * countproduct);
+  if (typeof value === "number") {
+    console.log("Bu son");
+  } else if (typeof value === "boolean") {
+    console.log("Bu ha yoki yoq");
+  } else {
+    console.log("Bilmiman");
+  }
 }
